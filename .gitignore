@@ -1,0 +1,40 @@
+# Build output
+target/
+build/
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs and local runtime state
+*.log
+logs/
+.mecoe/
+
+# Test/benchmark output and private corpus
+/corpus/
+/benchmark-output/
+/test-output/
+/tmp/
+
+# Private planning and research documents.
+# Local-only for now; do not publish until the owner explicitly approves.
+/MEMORY.md
+/AGENTS.md
+/docs/
+
+# When ready to publish documentation, move public docs to /documentation/
+# and remove the /docs/ ignore above.
